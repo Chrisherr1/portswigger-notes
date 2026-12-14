@@ -19,9 +19,9 @@ My personal study notes from the PortSwigger Web Security Academy, organized by 
 
 | Topic | Status | Learning path progress |
 |---|---|---|
-| Web Cache Deception | 🚧 In progress | 23 / 36 |
-| Cross-site Request Forgery (CSRF) | 🚧 In progress | — / 46 |
-| Server-side Request Forgery (SSRF) | DONE | — / 23 (13 Dec 2026) |
+| Web Cache Deception | DONE | 36 / 36 (15 Nov 2026) |
+| Cross-site Request Forgery (CSRF) | DONE | 46 / 46 (14 Dec 2026) |
+| Server-side Request Forgery (SSRF) | DONE | 23 / 23 (14 Dec 2026) |
 | WebSockets Vulnerabilities | DONE | 19 / 19 (29 Oct 2026) |
 | Path Traversal | DONE | 14 / 14 (31 Oct 2026) |
 | API Testing | DONE | 29 / 29 (31 Oct 2026) |
@@ -74,9 +74,7 @@ Start with the paths that are closest to done, then work through the rest.
 
 1. SQL injection (36 / 51)
 2. File upload vulnerabilities (21 / 35)
-3. Web Cache Deception (23 / 36)
-4. CSRF (in progress)
-5. Remaining: NoSQL injection, Clickjacking, Race conditions, Prototype pollution
+3. Remaining: NoSQL injection, Clickjacking, Race conditions, Prototype pollution
 
 ---
 
