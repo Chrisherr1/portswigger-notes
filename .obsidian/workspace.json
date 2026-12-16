@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Exploits/File Upload Vulnerabilities/3. Prevention of File Upload Vulns.md",
+                "file": "Exploits/Path Traversal/3. Prevention.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "3. Prevention of File Upload Vulns"
+              "title": "3. Prevention"
             }
           }
         ]
@@ -190,8 +190,11 @@
   },
   "active": "6fe975c6a405fafb",
   "lastOpenFiles": [
-    "Untitled.md",
+    "Exploits/Path Traversal/2. Things in your way.md",
+    "Exploits/Path Traversal/3. Prevention.md",
+    "Exploits/Path Traversal/1. Intro to Path Traversal.md",
     "Exploits/File Upload Vulnerabilities/3. Prevention of File Upload Vulns.md",
+    "Untitled.md",
     "Recon/Web LLM Attacks/3. AI Security Scanners.md",
     "Exploits/CSRF/1.  Introduction to CSRF.md",
     "Exploits/SSRF/1. Intro to SSRF.md",
@@ -219,9 +222,6 @@
     "Recon/Web LLM Attacks/1. Introduction.md",
     "Recon/Web LLM Attacks/Prevention.md",
     "Untitled.base",
-    "Exploits/Web Cache Deception/3. What are Path Mapping Discrepancies?.md",
-    "Exploits/Web Cache Deception/4. What are Delimiter Discrepancies.md",
-    "Exploits/Web Cache Deception/7. Exploiting File Name Cache Rules.md",
     "Exploits/Web Cache Poisoning",
     "Smaller Topics",
     "Exploits/WebSocketsVulnerabilities",

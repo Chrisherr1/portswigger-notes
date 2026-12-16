@@ -22,6 +22,7 @@ My personal study notes from the PortSwigger Web Security Academy, organized by 
 | Web Cache Deception                | DONE   | 36 / 36 (15 Nov 2026)  |
 | Cross-site Request Forgery (CSRF)  | DONE   | 46 / 46 (14 Dec 2026)  |
 | Server-side Request Forgery (SSRF) | DONE   | 23 / 23 (14 Dec 2026)  |
+| File Upload Vulnerabilities        | DONE   | 35 / 35 (15 Dec 2026)  |
 | WebSockets Vulnerabilities         | DONE   | 19 / 19 (29 Oct 2026)  |
 | Path Traversal                     | DONE   | 14 / 14 (31 Oct 2026)  |
 | API Testing                        | DONE   | 29 / 29 (31 Oct 2026)  |
@@ -38,7 +39,6 @@ My personal study notes from the PortSwigger Web Security Academy, organized by 
 | Server-side vulnerabilities          | Apprentice   | 52 / 52 (05 Apr 2026) |
 | Cross-origin resource sharing (CORS) | Practitioner | 21 / 21 (01 Apr 2026) |
 | SQL injection                        | Practitioner | 36 / 51               |
-| File upload vulnerabilities          | Practitioner | 21 / 35               |
 | Clickjacking (UI redressing)         | Practitioner | 1 / 19                |
 | NoSQL injection                      | Practitioner | 1 / 24                |
 | Prototype pollution                  | Practitioner | 0 / 65                |
@@ -73,7 +73,7 @@ Learn what the app exposes, who can do what, and how its workflows run.
 Start with the paths that are closest to done, then work through the rest.
 
 1. SQL injection (36 / 51)
-2. File upload vulnerabilities (21 / 35)
+2. ~~File upload vulnerabilities~~ (DONE)
 3. Remaining: NoSQL injection, Clickjacking, Race conditions, Prototype pollution
 
 ---
@@ -100,6 +100,12 @@ Start with the paths that are closest to done, then work through the rest.
 - [Exploiting path delimiters](<Exploits/Web Cache Deception/Lab: Exploiting path delimiters for web cache deception.md>)
 - [Delimiter wordlist](<Exploits/Web Cache Deception/delimiter-wordlist.txt>)
 
+
+### File Upload Vulnerabilities
+
+- [1) Intro to File Upload Vulnerabilities](<Exploits/File Upload Vulnerabilities/1. Into to File Upload vulnerabilities.md>)
+- [2) Exploiting File Upload Vulnerabilities](<Exploits/File Upload Vulnerabilities/2. Exploiting File Vulnerabilities.md>)
+- [3) Prevention of File Upload Vulnerabilities](<Exploits/File Upload Vulnerabilities/3. Prevention of File Upload Vulns.md>)
 
 ### WebSockets Vulnerabilities
 
