@@ -13,182 +13,15 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Exploits/Web Cache Deception/1) What are Web Caches?.md",
-                "mode": "preview",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1) What are Web Caches?"
-            }
-          },
-          {
-            "id": "fbb23e74a93a7697",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/Web Cache Deception/1) What are Web Caches?.md",
+                "file": "Exploits/File Upload Vulnerabilities/3. Prevention of File Upload Vulns.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "1) What are Web Caches?"
-            }
-          },
-          {
-            "id": "5d97eec791c37e01",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/Web Cache Deception/2) Constructing an Attack.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2) Constructing an Attack"
-            }
-          },
-          {
-            "id": "ff969e4d095f1d36",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Recon/Web LLM Attacks/3. AI Security Scanners.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. AI Security Scanners"
-            }
-          },
-          {
-            "id": "5af3759c9f082bbf",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/CSRF/1.  Introduction to CSRF.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1.  Introduction to CSRF"
-            }
-          },
-          {
-            "id": "8e5525f63be2829c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/SSRF/1. Intro to SSRF.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1. Intro to SSRF"
-            }
-          },
-          {
-            "id": "213324222ce700ec",
-            "type": "leaf",
-            "state": {
-              "type": "image",
-              "state": {
-                "file": "Screenshot 2026-11-26 at 4.15.59 PM.png"
-              },
-              "icon": "lucide-image",
-              "title": "Screenshot 2026-11-26 at 4.15.59 PM"
-            }
-          },
-          {
-            "id": "5bbcb027534b7c9b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/CSRF/2. Construct+Deliver CSRF exploit.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2. Construct+Deliver CSRF exploit"
-            }
-          },
-          {
-            "id": "bbc8db4626eb92b7",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/CSRF/3. CSRF Token and SameSite Cookie.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3. CSRF Token and SameSite Cookie"
-            }
-          },
-          {
-            "id": "19b16654b3e222ab",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/CSRF/4. Bypassing SameSite + CSRF (referer-based).md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "4. Bypassing SameSite + CSRF (referer-based)"
-            }
-          },
-          {
-            "id": "f8f14e6f8180139c",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/SSRF/1. Intro to SSRF.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "1. Intro to SSRF"
-            }
-          },
-          {
-            "id": "4a8bf935964b14d3",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/SSRF/2. Bypassing Defenses.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "2. Bypassing Defenses"
-            }
-          },
-          {
-            "id": "d1632ebec9958a24",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "Exploits/SSRF/3.  Blind SSRF.md",
-                "mode": "source",
-                "source": false
-              },
-              "icon": "lucide-file",
-              "title": "3.  Blind SSRF"
+              "title": "3. Prevention of File Upload Vulns"
             }
           }
-        ],
-        "currentTab": 6
+        ]
       }
     ],
     "direction": "vertical"
@@ -355,46 +188,46 @@
       "bases:Create new base": false
     }
   },
-  "active": "213324222ce700ec",
+  "active": "6fe975c6a405fafb",
   "lastOpenFiles": [
-    "Essential Skills.md",
-    "README.md",
-    "Exploits/CSRF/1.  Introduction to CSRF.md",
     "Untitled.md",
+    "Exploits/File Upload Vulnerabilities/3. Prevention of File Upload Vulns.md",
+    "Recon/Web LLM Attacks/3. AI Security Scanners.md",
+    "Exploits/CSRF/1.  Introduction to CSRF.md",
+    "Exploits/SSRF/1. Intro to SSRF.md",
+    "Exploits/File Upload Vulnerabilities/1. Into to File Upload vulnerabilities.md",
+    "Exploits/File Upload Vulnerabilities/2. Exploiting File Vulnerabilities.md",
+    "Exploits/CSRF/2. Construct+Deliver CSRF exploit.md",
+    "Smaller Topics/Information Disclosure.md",
+    "Exploits/Web Cache Deception/2. Constructing an Attack.md",
+    "Exploits/Web Cache Deception/1. What are Web Caches?.md",
+    "Exploits/WebSocketsVulnerabilities/WebSockets photo.png",
+    "README.md",
+    "Exploits/File Upload Vulnerabilities",
+    "Screenshot 2026-11-26 at 4.15.59 PM.png",
+    "Essential Skills.md",
     "Exploits/CSRF/Defenses against CSRF.md",
     "Exploits/CSRF/4. Bypassing SameSite + CSRF (referer-based).md",
-    "Exploits/CSRF/2. Construct+Deliver CSRF exploit.md",
     "Exploits/CSRF/3. CSRF Token and SameSite Cookie.md",
     "Exploits/Web Cache Poisoning/Prevention.md",
     "Exploits/SSRF/4.  Finding attack Surface for SSRF.md",
-    "Exploits/SSRF/1. Intro to SSRF.md",
     "Exploits/SSRF/3.  Blind SSRF.md",
     "Exploits/SSRF/2. Bypassing Defenses.md",
     "Exploits/SSRF",
-    "Screenshot 2026-11-26 at 4.15.59 PM.png",
-    "Recon/Web LLM Attacks/3. AI Security Scanners.md",
     "Exploits/CSRF",
     "Recon/Web LLM Attacks/2. Training Data Poisoning.md",
     "Recon/Web LLM Attacks/1. Introduction.md",
-    "Smaller Topics/Information Disclosure.md",
     "Recon/Web LLM Attacks/Prevention.md",
-    "Exploits/Web Cache Deception/1) What are Web Caches?.md",
     "Untitled.base",
-    "Exploits/Web Cache Deception/2) Constructing an Attack.md",
-    "Exploits/Web Cache Deception/3) What are Path Mapping Discrepancies?.md",
-    "Exploits/Web Cache Deception/4) What are Delimiter Discrepancies.md",
-    "Exploits/Web Cache Deception/7) Exploiting File Name Cache Rules.md",
+    "Exploits/Web Cache Deception/3. What are Path Mapping Discrepancies?.md",
+    "Exploits/Web Cache Deception/4. What are Delimiter Discrepancies.md",
+    "Exploits/Web Cache Deception/7. Exploiting File Name Cache Rules.md",
     "Exploits/Web Cache Poisoning",
-    "Exploits/Web Cache Deception/6) Normalization Discrepancies.md",
-    "Exploits/Web Cache Deception/5) What are Delimiter decoding Discrepancies?.md",
-    "Exploits/Web Cache Deception/3) What are Delimiter Discrepancies.md",
     "Smaller Topics",
-    "Exploits/WebSocketsVulnerabilities/WebSockets.png",
     "Exploits/WebSocketsVulnerabilities",
     "Exploits/Path Traversal",
     "Exploits/Web Cache Deception/delimiter-wordlist.txt",
     "Exploits/Web Cache Deception",
-    "Path Traversal",
     "WebSocketsVulnerabilities/WebSockets.png",
     "Exploits/Path Traversal/WebSocketsVulnerabilities/WebSockets.png"
   ]

@@ -17,32 +17,32 @@ My personal study notes from the PortSwigger Web Security Academy, organized by 
 
 ## Topics
 
-| Topic | Status | Learning path progress |
-|---|---|---|
-| Web Cache Deception | DONE | 36 / 36 (15 Nov 2026) |
-| Cross-site Request Forgery (CSRF) | DONE | 46 / 46 (14 Dec 2026) |
-| Server-side Request Forgery (SSRF) | DONE | 23 / 23 (14 Dec 2026) |
-| WebSockets Vulnerabilities | DONE | 19 / 19 (29 Oct 2026) |
-| Path Traversal | DONE | 14 / 14 (31 Oct 2026) |
-| API Testing | DONE | 29 / 29 (31 Oct 2026) |
-| GraphQL API Vulnerabilities | DONE | 29 / 29 (02 Nov 2026) |
-| Authentication Vulnerabilities | DONE | 55 / 55 (06 Nov 2026) |
-| Web LLM Attacks | DONE | 30 / 30 (09 Nov 2026) |
+| Topic                              | Status | Learning path progress |
+| ---------------------------------- | ------ | ---------------------- |
+| Web Cache Deception                | DONE   | 36 / 36 (15 Nov 2026)  |
+| Cross-site Request Forgery (CSRF)  | DONE   | 46 / 46 (14 Dec 2026)  |
+| Server-side Request Forgery (SSRF) | DONE   | 23 / 23 (14 Dec 2026)  |
+| WebSockets Vulnerabilities         | DONE   | 19 / 19 (29 Oct 2026)  |
+| Path Traversal                     | DONE   | 14 / 14 (31 Oct 2026)  |
+| API Testing                        | DONE   | 29 / 29 (31 Oct 2026)  |
+| GraphQL API Vulnerabilities        | DONE   | 29 / 29 (02 Nov 2026)  |
+| Authentication Vulnerabilities     | DONE   | 55 / 55 (06 Nov 2026)  |
+| Web LLM Attacks                    | DONE   | 30 / 30 (09 Nov 2026)  |
 
 > Some completed topics don't have notes for every section yet. I may revisit those later.
 
 ### Other learning paths (no notes yet)
 
-| Learning path | Level | Progress |
-|---|---|---|
-| Server-side vulnerabilities | Apprentice | 52 / 52 (05 Apr 2026) |
+| Learning path                        | Level        | Progress              |
+| ------------------------------------ | ------------ | --------------------- |
+| Server-side vulnerabilities          | Apprentice   | 52 / 52 (05 Apr 2026) |
 | Cross-origin resource sharing (CORS) | Practitioner | 21 / 21 (01 Apr 2026) |
-| SQL injection | Practitioner | 36 / 51 |
-| File upload vulnerabilities | Practitioner | 21 / 35 |
-| Clickjacking (UI redressing) | Practitioner | 1 / 19 |
-| NoSQL injection | Practitioner | 1 / 24 |
-| Prototype pollution | Practitioner | 0 / 65 |
-| Race conditions | Practitioner | 0 / 29 |
+| SQL injection                        | Practitioner | 36 / 51               |
+| File upload vulnerabilities          | Practitioner | 21 / 35               |
+| Clickjacking (UI redressing)         | Practitioner | 1 / 19                |
+| NoSQL injection                      | Practitioner | 1 / 24                |
+| Prototype pollution                  | Practitioner | 0 / 65                |
+| Race conditions                      | Practitioner | 0 / 29                |
 
 ---
 
@@ -84,13 +84,13 @@ Start with the paths that are closest to done, then work through the rest.
 
 **Concepts**
 
-- [1) What are Web Caches?](<Exploits/Web Cache Deception/1) What are Web Caches?.md>)
-- [2) Constructing an Attack](<Exploits/Web Cache Deception/2) Constructing an Attack.md>)
-- [3) What are Path Mapping Discrepancies?](<Exploits/Web Cache Deception/3) What are Path Mapping Discrepancies?.md>)
-- [4) What are Delimiter Discrepancies?](<Exploits/Web Cache Deception/4) What are Delimiter Discrepancies.md>)
-- [5) What are Delimiter Decoding Discrepancies?](<Exploits/Web Cache Deception/5) What are Delimiter decoding Discrepancies?.md>)
-- [6) Normalization Discrepancies](<Exploits/Web Cache Deception/6) Normalization Discrepancies.md>)
-- [7) Exploiting File Name Cache Rules](<Exploits/Web Cache Deception/7) Exploiting File Name Cache Rules.md>)
+- [1. What are Web Caches?](<1. What are Web Caches?.md>)
+- [2. Constructing an Attack](<2. Constructing an Attack.md>)
+- [3. What are Path Mapping Discrepancies?](<3. What are Path Mapping Discrepancies?.md>)
+- [4) What are Delimiter Discrepancies?](<4. What are Delimiter Discrepancies.md>)
+- [5) What are Delimiter Decoding Discrepancies?](<5. What are Delimiter decoding Discrepancies?.md>)
+- [6. Normalization Discrepancies](<6. Normalization Discrepancies.md>)
+- [7. Exploiting File Name Cache Rules](<7. Exploiting File Name Cache Rules.md>)
 - [Key Considerations](<Exploits/Web Cache Deception/Key Considerations.md>)
 - [Prevention](<Exploits/Web Cache Deception/Prevention.md>)
 
@@ -103,15 +103,15 @@ Start with the paths that are closest to done, then work through the rest.
 
 ### WebSockets Vulnerabilities
 
-- [Intro To Web Sockets](<Exploits/WebSocketsVulnerabilities/Intro To Web Sockets.md>)
-- [Understanding Exploitation](<Exploits/WebSocketsVulnerabilities/Understanding Exploititation.md>)
-- [Securing a WebSocket](<Exploits/WebSocketsVulnerabilities/Securing a WebSocket.md>)
+- [1. Intro To Web Sockets](<1. Intro To Web Sockets.md>)
+- [Understanding Exploitation](<2. Understanding Exploititation.md>)
+- [3. Securing a WebSocket](<3. Securing a WebSocket.md>)
 
 ### Path Traversal
 
-- [Intro to Path Traversal](<Exploits/Path Traversal/Intro to Path Traversal.md>)
-- [Common Obstacles](<Exploits/Path Traversal/Things in your way.md>)
-- [Prevention](<Exploits/Path Traversal/Prevention.md>)
+- [1. Intro to Path Traversal](<1. Intro to Path Traversal.md>)
+- [Common Obstacles](<2. Things in your way.md>)
+- [3. Prevention](<Exploits/Path Traversal/3. Prevention.md>)
 
 ### Cross-site Request Forgery (CSRF)
 
@@ -136,15 +136,15 @@ Start with the paths that are closest to done, then work through the rest.
 
 **API Recon**
 
-- [Introduction](<Recon/API testing/API Recon/Introduction.md>)
-- [Mass Assignment Vulnerabilities](<Recon/API testing/API Recon/Mass assignment Vulns.md>)
-- [Preventing Vulnerabilities in APIs](<Recon/API testing/API Recon/Preventing Vulnerabilities in APIs.md>)
+- [1. Introduction](<Recon/API testing/API Recon/1. Introduction.md>)
+- [Mass Assignment Vulnerabilities](<2. Mass assignment Vulns.md>)
+- [3. Preventing Vulnerabilities in APIs](<3. Preventing Vulnerabilities in APIs.md>)
 
 **Server-Side Parameter Pollution**
 
-- [Introduction to Server-Side Parameter Pollution](<Recon/API testing/Server-Side Parameter Pollution/Introduction to Server-Side Parameter Pollution.md>)
-- [Testing for Server-Side Parameter Pollution](<Recon/API testing/Server-Side Parameter Pollution/Testing for server-side parameter pollution.md>)
-- [Preventing Server-Side Parameter Pollution](<Recon/API testing/Server-Side Parameter Pollution/Prevention.md>)
+- [1. Introduction to Server-Side Parameter Pollution](<1. Introduction to Server-Side Parameter Pollution.md>)
+- [Testing for Server-Side Parameter Pollution](<2. Testing for server-side parameter pollution.md>)
+- [Preventing Server-Side Parameter Pollution](<Recon/API testing/Server-Side Parameter Pollution/3. Prevention.md>)
 
 ### GraphQL API Vulnerabilities
 
